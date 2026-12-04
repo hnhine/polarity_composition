@@ -1,0 +1,125 @@
+row_id,m_label_copy_trap_type,m_eval_balanced,sample_id,base_event_id,experiment,expected_label,target_label,target_var,control_type,split,base_label,source_label,base_site,source_site,base_prompt,source_prompt,base_assumption,source_assumption,base_claim,source_claim,m_base,m_src,p_i_base,p_i_src,p_c_base,p_c_src,mismatch_type,claim_subject,claim_verb_base,claim_verb_past,claim_object,claim_arg_type,n_assumptions,base_a1_span_end,base_a1_span_start,base_a2_span_end,base_a2_span_start,base_a3_span_end,base_a3_span_start,base_answer_span_end,base_answer_span_start,base_claim_polarity,base_claim_span_end,base_claim_span_start,base_prompt_matches_standard,base_source1_arg_type,base_source1_object,base_source1_polarity,base_source1_subject,base_source1_verb_base,base_source1_verb_past,base_source2_arg_type,base_source2_object,base_source2_polarity,base_source2_subject,base_source2_verb_base,base_source2_verb_past,base_source3_arg_type,base_source3_object,base_source3_polarity,base_source3_subject,base_source3_verb_base,base_source3_verb_past,matched_idx,mismatch_exclusion_relaxed,source_a1_span_end,source_a1_span_start,source_a2_span_end,source_a2_span_start,source_a3_span_end,source_a3_span_start,source_answer_span_end,source_answer_span_start,source_claim_polarity,source_claim_span_end,source_claim_span_start,source_prompt_matches_standard,source_source1_arg_type,source_source1_object,source_source1_polarity,source_source1_subject,source_source1_verb_base,source_source1_verb_past,source_source2_arg_type,source_source2_object,source_source2_polarity,source_source2_subject,source_source2_verb_base,source_source2_verb_past,source_source3_arg_type,source_source3_object,source_source3_polarity,source_source3_subject,source_source3_verb_base,source_source3_verb_past
+116400,,1,das_m_base_0850_idx1_ai+_c+_match_to_verb,base_0850,das_atomic,U,U,m,match_to_nomatch,test,T,U,claim_final,claim_final,"Assumption:
+1. Owen liked PlaceC.
+2. Luke closed ObjectC.
+3. Noah did not open ObjectC.
+
+Claim: Owen liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","Assumption:
+1. Owen visited PlaceC.
+2. Luke closed ObjectC.
+3. Noah did not open ObjectC.
+
+Claim: Owen liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","1. Owen liked PlaceC.
+2. Luke closed ObjectC.
+3. Noah did not open ObjectC.","1. Owen visited PlaceC.
+2. Luke closed ObjectC.
+3. Noah did not open ObjectC.",Owen liked PlaceC.,Owen liked PlaceC.,1,0,1,1,1,1,verb,Owen,like,liked,PlaceC,location,3,33,15,57,37,87,61,204,197,positive,114,96,1,location,PlaceC,positive,Owen,like,liked,object,ObjectC,positive,Luke,close,closed,object,ObjectC,negative,Noah,open,opened,0,0,35,15,59,39,89,63,206,199,positive,116,98,1,location,PlaceC,positive,Owen,visit,visited,object,ObjectC,positive,Luke,close,closed,object,ObjectC,negative,Noah,open,opened
+116401,,1,das_m_base_0850_idx1_ai+_c+_verb_to_match,base_0850,das_atomic,T,T,m,nomatch_to_match,test,U,T,claim_final,claim_final,"Assumption:
+1. Owen visited PlaceC.
+2. Luke closed ObjectC.
+3. Noah did not open ObjectC.
+
+Claim: Owen liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","Assumption:
+1. Owen liked PlaceC.
+2. Luke closed ObjectC.
+3. Noah did not open ObjectC.
+
+Claim: Owen liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","1. Owen visited PlaceC.
+2. Luke closed ObjectC.
+3. Noah did not open ObjectC.","1. Owen liked PlaceC.
+2. Luke closed ObjectC.
+3. Noah did not open ObjectC.",Owen liked PlaceC.,Owen liked PlaceC.,0,1,1,1,1,1,verb,Owen,like,liked,PlaceC,location,3,35,15,59,39,89,63,206,199,positive,116,98,1,location,PlaceC,positive,Owen,visit,visited,object,ObjectC,positive,Luke,close,closed,object,ObjectC,negative,Noah,open,opened,0,0,33,15,57,37,87,61,204,197,positive,114,96,1,location,PlaceC,positive,Owen,like,liked,object,ObjectC,positive,Luke,close,closed,object,ObjectC,negative,Noah,open,opened
+116402,activate_match,1,das_m_base_0850_idx1_ai+_c+_label_copy_verb,base_0850,das_atomic,T,T,m,label_copy_trap,test,U,F,claim_final,claim_final,"Assumption:
+1. Owen visited PlaceC.
+2. Luke closed ObjectC.
+3. Noah did not open ObjectC.
+
+Claim: Owen liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","Assumption:
+1. Owen did not like PlaceC.
+2. Luke closed ObjectC.
+3. Noah did not open ObjectC.
+
+Claim: Owen liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","1. Owen visited PlaceC.
+2. Luke closed ObjectC.
+3. Noah did not open ObjectC.","1. Owen did not like PlaceC.
+2. Luke closed ObjectC.
+3. Noah did not open ObjectC.",Owen liked PlaceC.,Owen liked PlaceC.,0,1,1,-1,1,1,verb,Owen,like,liked,PlaceC,location,3,35,15,59,39,89,63,206,199,positive,116,98,1,location,PlaceC,positive,Owen,visit,visited,object,ObjectC,positive,Luke,close,closed,object,ObjectC,negative,Noah,open,opened,0,0,40,15,64,44,94,68,211,204,positive,121,103,1,location,PlaceC,negative,Owen,like,liked,object,ObjectC,positive,Luke,close,closed,object,ObjectC,negative,Noah,open,opened
+116412,same_m1,1,das_m_base_0850_idx1_ai+_c+_label_copy_same_m1,base_0850,das_atomic,T,T,m,label_copy_trap_same_m1,test,T,F,claim_final,claim_final,"Assumption:
+1. Owen liked PlaceC.
+2. Rose did not open ObjectC.
+3. Noah cleaned ObjectC.
+
+Claim: Owen liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","Assumption:
+1. Owen did not like PlaceC.
+2. Rose did not open ObjectC.
+3. Noah cleaned ObjectC.
+
+Claim: Owen liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","1. Owen liked PlaceC.
+2. Rose did not open ObjectC.
+3. Noah cleaned ObjectC.","1. Owen did not like PlaceC.
+2. Rose did not open ObjectC.
+3. Noah cleaned ObjectC.",Owen liked PlaceC.,Owen liked PlaceC.,1,1,1,-1,1,1,,Owen,like,liked,PlaceC,location,3,33,15,63,37,88,67,205,198,positive,115,97,1,location,PlaceC,positive,Owen,like,liked,object,ObjectC,negative,Rose,open,opened,object,ObjectC,positive,Noah,clean,cleaned,0,,40,15,70,44,95,74,212,205,positive,122,104,1,location,PlaceC,negative,Owen,like,liked,object,ObjectC,negative,Rose,open,opened,object,ObjectC,positive,Noah,clean,cleaned

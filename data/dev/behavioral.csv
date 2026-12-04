@@ -1,0 +1,121 @@
+row_id,run_family,sample_id,base_event_id,experiment,condition,assumption,claim,prompt,expected_label,expected_R_sign,claim_subject,claim_verb_base,claim_verb_past,claim_object,claim_arg_type,claim_polarity,claim_axis_sign,source_subject,source_verb_base,source_verb_past,source_object,source_arg_type,source_polarity,overlap_type,overlap_count,same_subject,same_verb,same_object,match_idx,match_polarity,exp3_design,exp3_distractor_config,exp3_distractor_pattern,exp3_flipped_distractor_idx,exp3_target_pair_id,exp3_distractor_cell_id,sanity_type,phase_relation,phase_cos,n_assumptions,source1_subject,source1_verb,source1_verb_base,source1_verb_past,source1_object,source1_arg_type,source1_polarity,source1_overlap_type,source2_subject,source2_verb,source2_verb_base,source2_verb_past,source2_object,source2_arg_type,source2_polarity,source2_overlap_type,source3_subject,source3_verb,source3_verb_base,source3_verb_past,source3_object,source3_arg_type,source3_polarity,source3_overlap_type,logit_T,logit_F,logit_U,R,R_claim,R_axis,U_gap,pred_label,is_correct,phase_combo,screening_block,source1_overlap_count,source2_overlap_count,source3_overlap_count,supplement_section
+0,section4_screening,exp1_base_0000_pos_pos,base_0000,exp1_phase_flip,A+ C+,Ava collected ObjectB.,Ava collected ObjectB.,"Assumption: Ava collected ObjectB.
+
+Claim: Ava collected ObjectB.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+",T,1,Ava,collect,collected,ObjectB,object,positive,1,Ava,collect,collected,ObjectB,object,positive,SVO,3,1,1,1,,,,,,,,,,same,1,1,Ava,collect,collect,collected,ObjectB,object,positive,SVO,,,,,,,,,,,,,,,,,,,,,,,,,,,polarity_composition,3,,,
+1,section4_screening,exp1_base_0000_neg_pos,base_0000,exp1_phase_flip,A- C+,Ava did not collect ObjectB.,Ava collected ObjectB.,"Assumption: Ava did not collect ObjectB.
+
+Claim: Ava collected ObjectB.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+",F,-1,Ava,collect,collected,ObjectB,object,positive,1,Ava,collect,collected,ObjectB,object,negative,SVO,3,1,1,1,,,,,,,,,,opposite,-1,1,Ava,collect,collect,collected,ObjectB,object,negative,SVO,,,,,,,,,,,,,,,,,,,,,,,,,,,polarity_composition,3,,,
+4000,section4_screening,exp2_counterbalanced_base_0000_svo_pos_pos,base_0000,exp2_counterbalanced_overlap,SVO_A+C+,Ava collected ObjectB.,Ava collected ObjectB.,"Assumption: Ava collected ObjectB.
+
+Claim: Ava collected ObjectB.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+",T,1,Ava,collect,collected,ObjectB,object,positive,1,Ava,collect,collected,ObjectB,object,positive,SVO,3,1,1,1,,,,,,,,,,same,1,1,Ava,collect,collect,collected,ObjectB,object,positive,SVO,,,,,,,,,,,,,,,,,,,,,,,,,,A+ C+,matching_gate,3,,,exp2_counterbalanced_overlap
+4001,section4_screening,exp2_counterbalanced_base_0000_svo_neg_pos,base_0000,exp2_counterbalanced_overlap,SVO_A-C+,Ava did not collect ObjectB.,Ava collected ObjectB.,"Assumption: Ava did not collect ObjectB.
+
+Claim: Ava collected ObjectB.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+",F,-1,Ava,collect,collected,ObjectB,object,positive,1,Ava,collect,collected,ObjectB,object,negative,SVO,3,1,1,1,,,,,,,,,,opposite,-1,1,Ava,collect,collect,collected,ObjectB,object,negative,SVO,,,,,,,,,,,,,,,,,,,,,,,,,,A- C+,matching_gate,3,,,exp2_counterbalanced_overlap
+4004,section4_screening,exp2_counterbalanced_base_0000_sv_pos_pos,base_0000,exp2_counterbalanced_overlap,SV_A+C+,Ava collected ObjectA.,Ava collected ObjectB.,"Assumption: Ava collected ObjectA.
+
+Claim: Ava collected ObjectB.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+",U,0,Ava,collect,collected,ObjectB,object,positive,1,Ava,collect,collected,ObjectA,object,positive,SV,2,1,1,0,,,,,,,,,,same,1,1,Ava,collect,collect,collected,ObjectA,object,positive,SV,,,,,,,,,,,,,,,,,,,,,,,,,,A+ C+,matching_gate,2,,,exp2_counterbalanced_overlap
+4008,section4_screening,exp2_counterbalanced_base_0000_vo_pos_pos,base_0000,exp2_counterbalanced_overlap,VO_A+C+,Brian collected ObjectB.,Ava collected ObjectB.,"Assumption: Brian collected ObjectB.
+
+Claim: Ava collected ObjectB.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+",U,0,Ava,collect,collected,ObjectB,object,positive,1,Brian,collect,collected,ObjectB,object,positive,VO,2,0,1,1,,,,,,,,,,same,1,1,Brian,collect,collect,collected,ObjectB,object,positive,VO,,,,,,,,,,,,,,,,,,,,,,,,,,A+ C+,matching_gate,2,,,exp2_counterbalanced_overlap
+4012,section4_screening,exp2_counterbalanced_base_0000_s_only_pos_pos,base_0000,exp2_counterbalanced_overlap,S-only_A+C+,Ava closed ObjectC.,Ava collected ObjectB.,"Assumption: Ava closed ObjectC.
+
+Claim: Ava collected ObjectB.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+",U,0,Ava,collect,collected,ObjectB,object,positive,1,Ava,close,closed,ObjectC,object,positive,S-only,1,1,0,0,,,,,,,,,,same,1,1,Ava,close,close,closed,ObjectC,object,positive,S-only,,,,,,,,,,,,,,,,,,,,,,,,,,A+ C+,matching_gate,1,,,exp2_counterbalanced_overlap
+4016,section4_screening,exp2_counterbalanced_base_0000_none_pos_pos,base_0000,exp2_counterbalanced_overlap,none_A+C+,Emma closed ObjectC.,Ava collected ObjectB.,"Assumption: Emma closed ObjectC.
+
+Claim: Ava collected ObjectB.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+",U,0,Ava,collect,collected,ObjectB,object,positive,1,Emma,close,closed,ObjectC,object,positive,none,0,0,0,0,,,,,,,,,,same,1,1,Emma,close,close,closed,ObjectC,object,positive,none,,,,,,,,,,,,,,,,,,,,,,,,,,A+ C+,matching_gate,0,,,exp2_counterbalanced_overlap
+24000,section4_screening,exp3_base_0000_idx1_pos_anchor,base_0000,exp3_clean_selection,match_idx_1_positive,"1. Ava collected ObjectB.
+2. John cleaned ObjectA.
+3. John reached PlaceB.",Ava collected ObjectB.,"Assumption:
+1. Ava collected ObjectB.
+2. John cleaned ObjectA.
+3. John reached PlaceB.
+
+Claim: Ava collected ObjectB.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+",T,1,Ava,collect,collected,ObjectB,object,positive,1,Ava,collect,collected,ObjectB,object,positive,SVO,3,1,1,1,1,positive,minimal_pairs_v2,anchor,++,,exp3_base_0000_idx1_anchor,exp3_base_0000_idx1_pos,,,1,3,Ava,collect,collect,collected,ObjectB,object,positive,SVO,John,clean,clean,cleaned,ObjectA,object,positive,none,John,reach,reach,reached,PlaceB,location,positive,none,,,,,,,,,,,selective_retrieval,3,0,0,
+24001,section4_screening,exp3_base_0000_idx1_neg_anchor,base_0000,exp3_clean_selection,match_idx_1_negative,"1. Ava did not collect ObjectB.
+2. John cleaned ObjectA.
+3. John reached PlaceB.",Ava collected ObjectB.,"Assumption:
+1. Ava did not collect ObjectB.
+2. John cleaned ObjectA.
+3. John reached PlaceB.
+
+Claim: Ava collected ObjectB.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+",F,-1,Ava,collect,collected,ObjectB,object,positive,1,Ava,collect,collected,ObjectB,object,negative,SVO,3,1,1,1,1,negative,minimal_pairs_v2,anchor,++,,exp3_base_0000_idx1_anchor,exp3_base_0000_idx1_neg,,,-1,3,Ava,collect,collect,collected,ObjectB,object,negative,SVO,John,clean,clean,cleaned,ObjectA,object,positive,none,John,reach,reach,reached,PlaceB,location,positive,none,,,,,,,,,,,selective_retrieval,3,0,0,

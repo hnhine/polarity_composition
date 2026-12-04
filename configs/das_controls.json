@@ -1,0 +1,32 @@
+{
+  "rho": {
+    "flip_pi": 0.2,
+    "flip_pc": 0.2,
+    "hold_both": 0.2,
+    "source_m0": 0.2,
+    "gate_m0": 0.1,
+    "label_copy_trap": 0.1
+  },
+  "pc": {
+    "main": 0.6,
+    "probe_flip_both": 0.1,
+    "probe_flip_pi": 0.1,
+    "gate_m0": 0.1,
+    "label_copy_trap": 0.1
+  },
+  "m": {
+    "nomatch_to_match": 0.4,
+    "match_to_nomatch": 0.4,
+    "label_copy_trap": 0.1,
+    "label_copy_trap_same_m1": 0.1
+  },
+  "pi": {
+    "main": 0.3,
+    "active_source_m0": 0.3,
+    "probe_flip_both": 0.1,
+    "probe_flip_pc": 0.1,
+    "gate_m0": 0.05,
+    "label_copy_trap": 0.05,
+    "distractor": 0.1
+  }
+}

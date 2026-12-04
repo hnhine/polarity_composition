@@ -1,0 +1,218 @@
+row_id,pi_regime,sample_id,base_event_id,experiment,expected_label,target_label,target_var,control_type,split,base_label,source_label,base_site,source_site,base_prompt,source_prompt,base_assumption,source_assumption,base_claim,source_claim,m_base,m_src,p_i_base,p_i_src,p_c_base,p_c_src,distractor_idx,distractor_p_base,distractor_p_src,claim_subject,claim_verb_base,claim_verb_past,claim_object,claim_arg_type,n_assumptions,base_a1_span_end,base_a1_span_start,base_a2_span_end,base_a2_span_start,base_a3_span_end,base_a3_span_start,base_answer_span_end,base_answer_span_start,base_claim_polarity,base_claim_span_end,base_claim_span_start,base_prompt_matches_standard,base_source1_arg_type,base_source1_object,base_source1_polarity,base_source1_subject,base_source1_verb_base,base_source1_verb_past,base_source2_arg_type,base_source2_object,base_source2_polarity,base_source2_subject,base_source2_verb_base,base_source2_verb_past,base_source3_arg_type,base_source3_object,base_source3_polarity,base_source3_subject,base_source3_verb_base,base_source3_verb_past,matched_idx,pi_identity_probe,pred_H_label,pred_H_pc,pred_H_pi,pred_H_rel,source_a1_span_end,source_a1_span_start,source_a2_span_end,source_a2_span_start,source_a3_span_end,source_a3_span_start,source_answer_span_end,source_answer_span_start,source_claim_polarity,source_claim_span_end,source_claim_span_start,source_prompt_matches_standard,source_source1_arg_type,source_source1_object,source_source1_polarity,source_source1_subject,source_source1_verb_base,source_source1_verb_past,source_source2_arg_type,source_source2_object,source_source2_polarity,source_source2_subject,source_source2_verb_base,source_source2_verb_past,source_source3_arg_type,source_source3_object,source_source3_polarity,source_source3_subject,source_source3_verb_base,source_source3_verb_past
+71400,active,das_pi_base_0850_idx1_ai+_c+_main,base_0850,das_atomic,F,F,pi,main,test,T,F,a1_final,a1_final,"Assumption:
+1. Paul liked PlaceC.
+2. Cody visited PlaceA.
+3. Adam did not create ObjectC.
+
+Claim: Paul liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","Assumption:
+1. Paul did not like PlaceC.
+2. Cody visited PlaceA.
+3. Adam did not create ObjectC.
+
+Claim: Paul liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","1. Paul liked PlaceC.
+2. Cody visited PlaceA.
+3. Adam did not create ObjectC.","1. Paul did not like PlaceC.
+2. Cody visited PlaceA.
+3. Adam did not create ObjectC.",Paul liked PlaceC.,Paul liked PlaceC.,1,1,1,-1,1,1,,,,Paul,like,liked,PlaceC,location,3,33,15,57,37,89,61,206,199,positive,116,98,1,location,PlaceC,positive,Paul,like,liked,location,PlaceA,positive,Cody,visit,visited,object,ObjectC,negative,Adam,create,created,0,,F,T,F,F,40,15,64,44,96,68,213,206,positive,123,105,1,location,PlaceC,negative,Paul,like,liked,location,PlaceA,positive,Cody,visit,visited,object,ObjectC,negative,Adam,create,created
+71401,locality,das_pi_base_0850_idx1_ai+_c+_distractor,base_0850,das_atomic,T,T,pi,distractor,test,T,T,a2_final,a2_final,"Assumption:
+1. Paul liked PlaceC.
+2. Cody visited PlaceA.
+3. Adam did not create ObjectC.
+
+Claim: Paul liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","Assumption:
+1. Paul liked PlaceC.
+2. Cody did not visit PlaceA.
+3. Adam did not create ObjectC.
+
+Claim: Paul liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","1. Paul liked PlaceC.
+2. Cody visited PlaceA.
+3. Adam did not create ObjectC.","1. Paul liked PlaceC.
+2. Cody did not visit PlaceA.
+3. Adam did not create ObjectC.",Paul liked PlaceC.,Paul liked PlaceC.,1,1,1,1,1,1,1,1,-1,Paul,like,liked,PlaceC,location,3,33,15,57,37,89,61,206,199,positive,116,98,1,location,PlaceC,positive,Paul,like,liked,location,PlaceA,positive,Cody,visit,visited,object,ObjectC,negative,Adam,create,created,0,,T,T,T,T,33,15,63,37,95,67,212,205,positive,122,104,1,location,PlaceC,positive,Paul,like,liked,location,PlaceA,negative,Cody,visit,visited,object,ObjectC,negative,Adam,create,created
+71402,inactive,das_pi_base_0850_idx1_ai+_c+_gate,base_0850,das_atomic,U,U,pi,gate_m0,test,U,U,a1_final,a1_final,"Assumption:
+1. Paul liked PlaceA.
+2. Eva did not open ObjectB.
+3. Anna did not close ObjectC.
+
+Claim: Paul liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","Assumption:
+1. Paul did not like PlaceA.
+2. Eva did not open ObjectB.
+3. Anna did not close ObjectC.
+
+Claim: Paul liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","1. Paul liked PlaceA.
+2. Eva did not open ObjectB.
+3. Anna did not close ObjectC.","1. Paul did not like PlaceA.
+2. Eva did not open ObjectB.
+3. Anna did not close ObjectC.",Paul liked PlaceC.,Paul liked PlaceC.,0,0,1,-1,1,1,,,,Paul,like,liked,PlaceC,location,3,33,15,62,37,93,66,210,203,positive,120,102,1,location,PlaceA,positive,Paul,like,liked,object,ObjectB,negative,Eva,open,opened,object,ObjectC,negative,Anna,close,closed,0,,U,U,U,U,40,15,69,44,100,73,217,210,positive,127,109,1,location,PlaceA,negative,Paul,like,liked,object,ObjectB,negative,Eva,open,opened,object,ObjectC,negative,Anna,close,closed
+71403,inactive,das_pi_base_0850_idx1_ai+_c+_label_copy_trap,base_0850,das_atomic,U,U,pi,label_copy_trap,test,U,F,a1_final,a1_final,"Assumption:
+1. Paul liked PlaceA.
+2. Eva did not open ObjectB.
+3. Anna did not close ObjectC.
+
+Claim: Paul liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","Assumption:
+1. Paul did not like PlaceC.
+2. Martin did not clean ObjectC.
+3. Mia did not collect ObjectA.
+
+Claim: Paul liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","1. Paul liked PlaceA.
+2. Eva did not open ObjectB.
+3. Anna did not close ObjectC.","1. Paul did not like PlaceC.
+2. Martin did not clean ObjectC.
+3. Mia did not collect ObjectA.",Paul liked PlaceC.,Paul liked PlaceC.,0,1,1,-1,1,1,,,,Paul,like,liked,PlaceC,location,3,33,15,62,37,93,66,210,203,positive,120,102,1,location,PlaceA,positive,Paul,like,liked,object,ObjectB,negative,Eva,open,opened,object,ObjectC,negative,Anna,close,closed,0,,F,U,U,U,40,15,73,44,105,77,222,215,positive,132,114,1,location,PlaceC,negative,Paul,like,liked,object,ObjectC,negative,Martin,clean,cleaned,object,ObjectA,negative,Mia,collect,collected
+71416,active,das_pi_base_0850_idx1_ai+_c+_active_source_m0,base_0850,das_atomic,F,F,pi,active_source_m0,test,T,U,a1_final,a1_final,"Assumption:
+1. Paul liked PlaceC.
+2. Eric did not open ObjectC.
+3. Ava closed ObjectA.
+
+Claim: Paul liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","Assumption:
+1. Paul did not like PlaceB.
+2. Sara reached PlaceA.
+3. John collected ObjectB.
+
+Claim: Paul liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","1. Paul liked PlaceC.
+2. Eric did not open ObjectC.
+3. Ava closed ObjectA.","1. Paul did not like PlaceB.
+2. Sara reached PlaceA.
+3. John collected ObjectB.",Paul liked PlaceC.,Paul liked PlaceC.,1,0,1,-1,1,1,,,,Paul,like,liked,PlaceC,location,3,33,15,63,37,86,67,203,196,positive,113,95,1,location,PlaceC,positive,Paul,like,liked,object,ObjectC,negative,Eric,open,opened,object,ObjectA,positive,Ava,close,closed,0,,U,T,F,F,40,15,64,44,91,68,208,201,positive,118,100,1,location,PlaceB,negative,Paul,like,liked,location,PlaceA,positive,Sara,reach,reached,object,ObjectB,positive,John,collect,collected
+71420,active,das_pi_base_0850_idx1_ai+_c+_probe_flip_both,base_0850,das_atomic,F,F,pi,probe_flip_both,test,T,T,a1_final,a1_final,"Assumption:
+1. Paul liked PlaceC.
+2. Clara did not collect ObjectB.
+3. Grace did not enter PlaceB.
+
+Claim: Paul liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","Assumption:
+1. Paul did not like PlaceC.
+2. Clara did not collect ObjectB.
+3. Grace did not enter PlaceB.
+
+Claim: Paul did not like PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","1. Paul liked PlaceC.
+2. Clara did not collect ObjectB.
+3. Grace did not enter PlaceB.","1. Paul did not like PlaceC.
+2. Clara did not collect ObjectB.
+3. Grace did not enter PlaceB.",Paul liked PlaceC.,Paul did not like PlaceC.,1,1,1,-1,1,-1,,,,Paul,like,liked,PlaceC,location,3,33,15,67,37,98,71,215,208,positive,125,107,1,location,PlaceC,positive,Paul,like,liked,object,ObjectB,negative,Clara,collect,collected,location,PlaceB,negative,Grace,enter,entered,0,flip_both,T,F,F,T,40,15,74,44,105,78,229,222,negative,139,114,1,location,PlaceC,negative,Paul,like,liked,object,ObjectB,negative,Clara,collect,collected,location,PlaceB,negative,Grace,enter,entered
+71421,active,das_pi_base_0850_idx1_ai+_c+_probe_flip_pc,base_0850,das_atomic,T,T,pi,probe_flip_pc,test,T,F,a1_final,a1_final,"Assumption:
+1. Paul liked PlaceC.
+2. Clara did not collect ObjectB.
+3. Grace did not enter PlaceB.
+
+Claim: Paul liked PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","Assumption:
+1. Paul liked PlaceC.
+2. Clara did not collect ObjectB.
+3. Grace did not enter PlaceB.
+
+Claim: Paul did not like PlaceC.
+
+Choose exactly one:
+T = must be true
+F = must be false
+U = cannot be determined
+
+Answer:
+","1. Paul liked PlaceC.
+2. Clara did not collect ObjectB.
+3. Grace did not enter PlaceB.","1. Paul liked PlaceC.
+2. Clara did not collect ObjectB.
+3. Grace did not enter PlaceB.",Paul liked PlaceC.,Paul did not like PlaceC.,1,1,1,1,1,-1,,,,Paul,like,liked,PlaceC,location,3,33,15,67,37,98,71,215,208,positive,125,107,1,location,PlaceC,positive,Paul,like,liked,object,ObjectB,negative,Clara,collect,collected,location,PlaceB,negative,Grace,enter,entered,0,flip_pc,F,F,T,F,33,15,67,37,98,71,222,215,negative,132,107,1,location,PlaceC,positive,Paul,like,liked,object,ObjectB,negative,Clara,collect,collected,location,PlaceB,negative,Grace,enter,entered
